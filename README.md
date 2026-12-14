@@ -12,10 +12,10 @@ composer require spryker-feature/promotions-discounts
 
 ## Optional modules
 - [CartCodeExtension ^1.2.0](https://github.com/spryker/cart-code-extension) (Extension)
-- [CartCodesRestApi ^1.8.0](https://github.com/spryker/cart-codes-rest-api) (Legacy Glue)
+- [CartCodesRestApi ^1.9.0](https://github.com/spryker/cart-codes-rest-api) (Legacy Glue)
 - [CartCodesRestApiExtension ^1.0.0](https://github.com/spryker/cart-codes-rest-api-extension) (Extension)
 - [CategoryDiscountConnector ^1.4.0](https://github.com/spryker/category-discount-connector) (Connector)
-- [CustomerGroupDiscountConnector ^2.2.0](https://github.com/spryker/customer-group-discount-connector) (Connector)
+- [CustomerGroupDiscountConnector ^2.3.0](https://github.com/spryker/customer-group-discount-connector) (Connector)
 - [DiscountCalculationConnector ^5.4.0](https://github.com/spryker/discount-calculation-connector) (Connector)
 - [DiscountPromotionsRestApi ^1.7.0](https://github.com/spryker/discount-promotions-rest-api) (Legacy Glue)
 - [DiscountsRestApi ^1.0.0](https://github.com/spryker/discounts-rest-api) (Legacy Glue)
@@ -26,4 +26,4 @@ composer require spryker-feature/promotions-discounts
 - [ProductLabelDiscountConnector ^3.3.0](https://github.com/spryker/product-label-discount-connector) (Connector)
 - [ProductLabelsRestApi](https://github.com/spryker/product-labels-rest-api) (Legacy Glue)
 - [SalesDiscountConnector ^1.1.0](https://github.com/spryker/sales-discount-connector) (Connector)
-- [ShipmentDiscountConnector ^4.1.0](https://github.com/spryker/shipment-discount-connector) (Connector)
+- [ShipmentDiscountConnector ^4.2.0](https://github.com/spryker/shipment-discount-connector) (Connector)
